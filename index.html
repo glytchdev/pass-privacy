@@ -11,43 +11,96 @@
   .meta { color: #666; margin-top: 4px; }
   .icon { display: block; border-radius: 24px; margin-bottom: 16px; }
   code { background: #f2f2f2; padding: 1px 4px; border-radius: 4px; }
+  .box { background: #f5f7fb; border: 1px solid #dfe5ef; border-radius: 12px; padding: 4px 18px; }
+  nav a { margin-right: 14px; }
 </style>
 </head>
 <body>
 <img class="icon" src="icon.jpg" alt="P.A.S.S. app icon" width="112" height="112">
 <h1>P.A.S.S. Privacy Policy</h1>
-<p class="meta">Developer: GlytchDev · Last updated: 18 December 2026</p>
+<p class="meta">Developer: GlytchDev · Last updated: 19 December 2026 · Applies to version 3.3 and later</p>
+<nav><a href="data-safety.html">Data safety summary</a><a href="#contact">Contact</a></nav>
 
-<p>P.A.S.S. is a password manager for Android. It is built so that your passwords stay under your control.
-This policy explains what the app does with your data.</p>
+<p>P.A.S.S. (Password Analyzer &amp; Strength Security) is a password manager for Android made by GlytchDev.
+It is built so that your passwords stay under your control. This policy explains what the app does with
+your data, in plain words.</p>
 
 <h2>Summary</h2>
+<div class="box">
 <ul>
-  <li>GlytchDev does not collect, store or receive any of your personal data.</li>
-  <li>Your vault is encrypted and stored only on your device.</li>
-  <li>The app has no ads, no analytics and no tracking.</li>
-  <li>Optional backups go to <strong>your own</strong> Google Drive, encrypted on your phone first. GlytchDev can't read them.</li>
+  <li><strong>Your passwords never leave your phone unencrypted.</strong> GlytchDev runs no servers and can't see your vault.</li>
+  <li>The vault is encrypted with AES-256-GCM and stored only on your device.</li>
+  <li><strong>The free plan shows ads</strong> (banner and video ads from Google AdMob). Google may use your device's
+    advertising ID and other device data to show and measure ads. See <a href="#ads">Ads</a>.</li>
+  <li><strong>P.A.S.S. Pro has no ads at all.</strong> For Pro users the ad software isn't even started.</li>
+  <li>The app has no analytics or tracking of its own.</li>
+  <li>Optional backups go to <strong>your own</strong> Google Drive or a file you choose, encrypted on your phone first.
+    GlytchDev can't read them.</li>
 </ul>
+</div>
 
 <h2>Data stored on your device</h2>
-<p>The passwords and other items you save are encrypted with AES-256-GCM. The key is protected by your master
-password and by the Android Keystore. The vault never leaves your device unless you choose to back it up.
-The app turns off Android's automatic cloud backup and device-to-device transfer for its data.</p>
+<p>The logins, notes and 2FA (authenticator) keys you save are encrypted with AES-256-GCM. The key is protected by
+your master password (PBKDF2, 600,000 rounds) and by the Android Keystore. The vault never leaves your device
+unless you choose to back it up. The app turns off Android's automatic cloud backup and device-to-device
+transfer for its data, and blocks screenshots of its screens.</p>
 
-<h2>Optional Google Drive backup</h2>
+<h2 id="ads">Ads (free plan only)</h2>
+<p>The free plan shows banner ads and, from time to time, short video ads. These are provided by
+<strong>Google AdMob</strong>, Google's ad service. To show, limit and measure ads and to prevent ad fraud,
+the Google Mobile Ads software inside the app may collect and share with Google:</p>
+<ul>
+  <li>your device's <strong>advertising ID</strong> (and app set ID),</li>
+  <li>your <strong>IP address</strong>, which can show your approximate location,</li>
+  <li>how you interact with ads (for example views and taps), and</li>
+  <li>basic device and app information, including crash and performance data from the ad software.</li>
+</ul>
+<p>The ad software never sees your vault, your passwords or anything you type into P.A.S.S.</p>
+<p><strong>Your choices.</strong> If you are in the European Economic Area, the UK or Switzerland, the app asks
+for your consent before personalised ads are shown, using Google's consent tool. In your phone's settings
+(Settings › Google › Ads, or Settings › Privacy › Ads) you can delete or reset your advertising ID or opt out of
+personalised ads. Upgrading to P.A.S.S. Pro removes all ads and stops the ad software from running.</p>
+<p>Google's use of this data is covered by
+<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>
+and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Data-breach check</h2>
+<p>P.A.S.S. can check whether a password has appeared in a known data breach, using the free
+<a href="https://haveibeenpwned.com/Passwords">Have I Been Pwned "Pwned Passwords"</a> service.
+Your password is never sent. The app makes a SHA-1 fingerprint (hash) of the password on your phone and
+sends only its <strong>first 5 characters</strong>. The service replies with every breached hash that starts
+with those 5 characters (hundreds of them, padded with fake entries), and your phone checks for a match
+itself. This is called <em>k-anonymity</em>: the service can't tell which password, or whether any, you
+were checking. Like any website, the service sees your IP address when the app connects.
+The check only runs when you ask for it.</p>
+
+<h2>Autofill</h2>
+<p>If you turn on P.A.S.S. as your phone's autofill service, Android shows the app the layout of the screen
+you're on when you tap a login box. P.A.S.S. uses this only to find username and password fields and to see
+which app or website they belong to. Nothing from that screen is stored or sent anywhere. Nothing from your vault
+is read until you unlock P.A.S.S. and choose a login, and websites are only offered logins saved for that site.</p>
+
+<h2>Fingerprint unlock</h2>
+<p>Fingerprint (biometric) unlock uses Android's built-in system. P.A.S.S. never sees or stores your fingerprint:
+Android only tells the app whether the check passed, and unlocks a key kept in the phone's secure hardware.</p>
+
+<h2>Importing from other apps</h2>
+<p>When you import a CSV file exported from another password manager, the file is read on your phone and its
+logins are added to your encrypted vault. The file isn't uploaded anywhere. Because such files are not
+encrypted, the app reminds you to delete the file after importing.</p>
+
+<h2>Optional Google Drive backup (Pro)</h2>
 <p>If you connect Google Drive, the app uses the <code>drive.appdata</code> permission. This lets it see only a
 hidden folder that belongs to P.A.S.S. in your own Drive. It can't see, open or change any of your other Drive files.
 Backups are encrypted on your phone before upload and open only with your recovery key. Google and GlytchDev
 see only encrypted data. GlytchDev runs no server and never receives your backups or your Google account details.</p>
 <p>You can disconnect at any time in the app. You can also remove access at
-<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
-Google's handling of your Drive is covered by the
-<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 <p>P.A.S.S.'s use of information received from Google APIs follows the
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
 including the Limited Use requirements.</p>
 
-<h2>Backup files you export</h2>
+<h2>Backup files you export (Pro)</h2>
 <p>You can export an encrypted backup file and save it wherever you choose. That file is encrypted the same way
 and opens only with your recovery key.</p>
 
@@ -55,13 +108,23 @@ and opens only with your recovery key.</p>
 <p>P.A.S.S. Pro subscriptions are handled by Google Play Billing. Google processes the payment. The app only learns
 whether your subscription is active. GlytchDev does not receive your payment details.</p>
 
+<h2>Data GlytchDev receives</h2>
+<p>None. GlytchDev has no servers, accounts or analytics, so there is no personal data held by GlytchDev to
+access or delete. Uninstalling the app deletes your vault from the phone. Data used for ads is held by Google;
+you can manage it at <a href="https://myadcenter.google.com/">My Ad Center</a> and reset your advertising ID
+in your phone's settings.</p>
+
+<h2>Security</h2>
+<p>All connections the app makes (ads, breach check, Google Drive, Google Play) use encrypted HTTPS.
+After 5 wrong master passwords the vault erases itself.</p>
+
 <h2>Children</h2>
-<p>The app is not directed at children under 13 and does not knowingly collect data from anyone.</p>
+<p>The app is not directed at children under 13 and does not knowingly collect personal data from them.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, we will update this page and the date above.</p>
 
-<h2>Contact</h2>
+<h2 id="contact">Contact</h2>
 <p>Questions? Email <a href="mailto:team.glytchdev@gmail.com">team.glytchdev@gmail.com</a>.</p>
 </body>
 </html>

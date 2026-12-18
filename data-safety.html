@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>P.A.S.S. Data Safety</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; color: #1d1d1f; }
+  h1 { font-size: 1.8rem; margin-bottom: 0; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; }
+  .meta { color: #666; margin-top: 4px; }
+  .icon { display: block; border-radius: 24px; margin-bottom: 16px; }
+  table { border-collapse: collapse; width: 100%; margin: 8px 0 4px; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid #e3e6ec; }
+  th { background: #f5f7fb; font-weight: 600; }
+  .yes { color: #b4232a; font-weight: 600; }
+  .no { color: #1a7f37; font-weight: 600; }
+  .note { color: #555; font-size: 14px; }
+  nav a { margin-right: 14px; }
+</style>
+</head>
+<body>
+<img class="icon" src="icon.jpg" alt="P.A.S.S. app icon" width="112" height="112">
+<h1>P.A.S.S. Data Safety</h1>
+<p class="meta">Developer: GlytchDev · Last updated: 19 December 2026 · Version 3.3</p>
+<nav><a href="index.html">Full privacy policy</a><a href="mailto:team.glytchdev@gmail.com">Contact</a></nav>
+
+<p>This page sums up, in the same terms Google Play uses, what data P.A.S.S. collects and shares.
+Everything here comes from the <strong>Google AdMob ads in the free plan</strong>. P.A.S.S. itself, and GlytchDev,
+collect nothing. <strong>P.A.S.S. Pro has no ads, so none of the data below is collected for Pro users.</strong></p>
+
+<h2>At a glance</h2>
+<table>
+  <tr><th>Question</th><th>Answer</th></tr>
+  <tr><td>Contains ads</td><td class="yes">Yes (free plan: banner and video ads by Google AdMob)</td></tr>
+  <tr><td>Uses the advertising ID</td><td class="yes">Yes, for ads only, through Google AdMob</td></tr>
+  <tr><td>Collects or shares personal data</td><td class="yes">Yes, via the ad software only (see below)</td></tr>
+  <tr><td>Your passwords and vault</td><td class="no">Never collected or shared. Encrypted on your phone</td></tr>
+  <tr><td>Data encrypted in transit</td><td class="no">Yes, all connections use HTTPS</td></tr>
+  <tr><td>Can you stop the collection?</td><td>Upgrade to Pro (no ads), or limit it with consent and your phone's ad settings</td></tr>
+  <tr><td>Can you ask for your data to be deleted?</td><td>GlytchDev holds no data about you. Ad data is held by Google: reset your advertising ID or use <a href="https://myadcenter.google.com/">My Ad Center</a></td></tr>
+  <tr><td>Independent security review</td><td>Not yet</td></tr>
+</table>
+
+<h2>Data collected and shared (free plan, by Google AdMob)</h2>
+<table>
+  <tr><th>Data type</th><th>What it is</th><th>Collected</th><th>Shared</th><th>Why</th></tr>
+  <tr><td>Device or other IDs</td><td>Advertising ID, app set ID</td><td>Yes</td><td>Yes, with Google</td><td>Advertising, analytics, fraud prevention</td></tr>
+  <tr><td>Approximate location</td><td>Worked out from your IP address. No GPS</td><td>Yes</td><td>Yes, with Google</td><td>Advertising, analytics, fraud prevention</td></tr>
+  <tr><td>App interactions</td><td>Ad views and taps, app launches</td><td>Yes</td><td>Yes, with Google</td><td>Advertising, analytics, fraud prevention</td></tr>
+  <tr><td>Crash logs and diagnostics</td><td>From the ad software</td><td>Yes</td><td>Yes, with Google</td><td>Analytics, fraud prevention</td></tr>
+</table>
+<p class="note">Collection is part of the free plan and can't be switched off inside it; it stops completely with Pro.
+In the EEA, UK and Switzerland you're asked for consent before personalised ads.</p>
+
+<h2>Not collected</h2>
+<table>
+  <tr><th>Feature</th><th>Why it isn't "collected"</th></tr>
+  <tr><td>Passwords, logins, notes, 2FA keys</td><td>Stored only on your phone, encrypted with AES-256-GCM. GlytchDev runs no servers.</td></tr>
+  <tr><td>Google Drive backup (Pro)</td><td>Encrypted on your phone first, saved to a private folder in <em>your own</em> Drive. Only your recovery key opens it; GlytchDev never receives it.</td></tr>
+  <tr><td>Data-breach check</td><td>Only the first 5 characters of a password's SHA-1 hash are sent to Have I Been Pwned (k-anonymity). That can't reveal your password, and it isn't linked to you.</td></tr>
+  <tr><td>Autofill</td><td>Reads which login boxes are on screen, on your phone only. Nothing is stored or sent.</td></tr>
+  <tr><td>Fingerprint unlock</td><td>Handled by Android. The app never sees your fingerprint.</td></tr>
+  <tr><td>CSV import</td><td>Read on your phone. Nothing is uploaded.</td></tr>
+  <tr><td>Purchases</td><td>Handled by Google Play. The app only learns whether Pro is active.</td></tr>
+</table>
+
+<h2>Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Used for</th></tr>
+  <tr><td>Internet, network state</td><td>Ads (free plan), breach check, Drive backup, Google Play purchases</td></tr>
+  <tr><td>Advertising ID (<code>AD_ID</code>)</td><td>Ads in the free plan (added by Google AdMob)</td></tr>
+  <tr><td>Android ad services (Privacy Sandbox: ad ID, topics, attribution)</td><td>Ads in the free plan, added by Google AdMob. Android's privacy-friendlier way to show ads; you can turn these off in Settings › Privacy › Ads</td></tr>
+  <tr><td>Wake lock, foreground service</td><td>Added by Google AdMob so it can finish small background tasks for ads</td></tr>
+  <tr><td>Biometric</td><td>Optional fingerprint unlock</td></tr>
+  <tr><td>Billing</td><td>Buying P.A.S.S. Pro through Google Play</td></tr>
+  <tr><td>Autofill service</td><td>Only if you choose P.A.S.S. as your autofill service</td></tr>
+</table>
+
+<p class="note">Questions? Email <a href="mailto:team.glytchdev@gmail.com">team.glytchdev@gmail.com</a>.</p>
+</body>
+</html>
